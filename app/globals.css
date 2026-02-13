@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand text-ink;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(192, 75, 42, 0.12), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(14, 15, 18, 0.08), transparent 40%),
+    linear-gradient(180deg, #f5f0e8, #efe7da);
+  min-height: 100vh;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-6xl px-6;
+}
+
+.surface {
+  @apply rounded-3xl bg-white/70 shadow-soft backdrop-blur;
+}
